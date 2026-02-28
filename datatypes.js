@@ -20,6 +20,7 @@ const person = { // objects collection of data of different types
     isSatisfied : false
 }
 console.log(`${person.myName} ${person.faculty} ${person.college} ${person.isSatisfied}`); 
+
 const {myName, faculty, college, isSatisfied} = person; // destructuring the object, modern way to 
 console.log(faculty)
 /*
