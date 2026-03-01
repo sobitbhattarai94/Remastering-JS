@@ -1,3 +1,4 @@
+console.log("D A T A T Y P E S")
 // PRIMITIVE DATATYPES
 let fullName = "Hari Bhattarai"; // String = used to store texts or sequence of characters. wrapped in quotes
 let age = 22; // Number = for numerical value: int, float etc
