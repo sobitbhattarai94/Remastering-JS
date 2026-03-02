@@ -1,64 +1,78 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Revisiting JavaScript</title>
-</head>
-<body style="font-family: Arial, Helvetica, sans-serif;">
-    <h1 style="text-align: center;">Hello JavaScript</h1>
+  </head>
+  <body style="font-family: Arial, Helvetica, sans-serif">
+    <h1 style="text-align: center">Hello JavaScript</h1>
 
     <h2>Chapter 1: Datatypes</h2>
     <p>primitive and non primitive data types.</p>
     <ul title="primitive datatypes">
-        <li>string</li>
-        <li>number</li>
-        <li>boolean</li>
-        <li>null</li>
-        <li>undefined</li>
+      <li>string</li>
+      <li>number</li>
+      <li>boolean</li>
+      <li>null</li>
+      <li>undefined</li>
     </ul>
     <ul title="non-primitive datatypes">
-        <li>objects</li>
-        <li>arrays</li>
+      <li>objects</li>
+      <li>arrays</li>
     </ul>
 
     <h2>Chapter 2: Operators</h2>
     <ul title="Based on Number of Operands">
-        <li>unary</li>
-        <li>binary</li>
-        <li>ternary</li>
+      <li>unary</li>
+      <li>binary</li>
+      <li>ternary</li>
     </ul>
     <ul title="Based on Functionality/Purpose">
-        <li>assignment</li>
-        <li>comparision</li>
-        <li>arithmetic</li>
-        <li>logical</li>
-        <li>bitwise</li>
+      <li>assignment</li>
+      <li>comparision</li>
+      <li>arithmetic</li>
+      <li>logical</li>
+      <li>bitwise</li>
     </ul>
 
     <h2>Chapter 3: Conditionals</h2>
     <p>performs different actions based on different conditions</p>
     <ul title="Types of Conditionals">
-        <li>if statements</li>
-        <li>if-else statements</li>
-        <li>else-if</li>
-        <li>switch statements</li>
-        <li>ternary operator</li>
+      <li>if statements</li>
+      <li>if-else statements</li>
+      <li>else-if</li>
+      <li>switch statements</li>
+      <li>ternary operator</li>
     </ul>
 
     <h2>Chapter 4: Loops</h2>
     <p>for iterative/repeatitive tasks</p>
     <ul title="Types of Loops">
-        <li>while loop</li>
-        <li>for loop</li>
-        <li>for of loop (arrays)</li>
-        <li>for in loop (objects)</li>
-        <li>forEach loop</li>
+      <li>while loop</li>
+      <li>for loop</li>
+      <li>for of loop (arrays)</li>
+      <li>for in loop (objects)</li>
+      <li>forEach loop</li>
+    </ul>
+
+    <h2>Chapter 5: Functions</h2>
+    <p>A block of code that performs a specific task.</p>
+    <ul title="1. Built-In Functions">
+      <li>Global (parseInt(), parseFloat(), isNaN())</li>
+      <li>Method-based (.map(), .filter(), .push(), .toUpperCase())</li>
+      <li>Console/Timers (console.log(), setTimeout(), setInterval())</li>
+    </ul>
+    <ul title="2. User Defined Functions">
+      <li>Function Declaration (Hoisted: can be called before they appear in code)</li>
+      <li>Function Expression (Stored in variable. Not Hoisded: can only be used after they are defined)</li>
+      <li>Arrow Functions</li>
     </ul>
     <!-- all scripts in different topics -->
     <script type="module" src="datatypes.js"></script>
     <script type="module" src="operators.js"></script>
     <script type="module" src="conditionals.js"></script>
     <script type="module" src="loops.js"></script>
-</body>
+    <script type="module" src="functions.js"></script>
+  </body>
 </html>
