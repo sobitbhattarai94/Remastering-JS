@@ -1,4 +1,5 @@
-console.log("\n\nO P E R A T O R S ")
+console.log("===============================================================");
+console.log("O P E R A T O R S ")
 //ARITHMETIC OPERATORS: performs calculations on numbers
 let a = 10, b=5;
 console.log("arithmetic operators");

@@ -4,7 +4,7 @@ let fullName = "Hari Bhattarai"; // String = used to store texts or sequence of 
 let age = 22; // Number = for numerical value: int, float etc
 let isLockedIn = true; // Boolean = true or false (used in decision making)
 let variable = null; // a variable that has a null value
-let unknown; // displays undefined if logged (since variable is declared but not initialized)
+let unknown; // displays undefined if console.log (since variable is declared but not initialized)
 
 console.log(`${fullName} ${age} ${isLockedIn} ${variable} ${unknown}`); // Hari Bhattarai 22 true null undefined
 
@@ -28,9 +28,10 @@ console.log(faculty)
 
  old way to access object's data
  person.myName
+ or
  person[myName]
 
- modern way / destructuring 
+ modern way (destructuring) 
  const {myName, faculty, college, isSatisfied} = person;
  console.log(faculty) // prints faculty
 

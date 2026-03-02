@@ -1,4 +1,5 @@
-console.log("\n\nC O N D I T I O N A L S")
+console.log("===============================================================");
+console.log("C O N D I T I O N A L S")
 // if statements
 console.log("if statements")
 let score = 75
