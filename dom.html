@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>DOM KO LAGI XUTTAI</title>
+  </head>
+  <body>
+    <div id="container" style="padding: 20px; border: 2px solid #ccc; transition: 0.3s">
+      <h2 id="main-title">DOM Masterclass</h2>
+      <p class="description">Hover over me or click the buttons!</p>
+
+      <input type="text" id="user-input" placeholder="Type something..." />
+      <div style="margin-top: 10px">
+        <button id="btn-text">Update Text</button>
+        <button id="btn-html">Update HTML</button>
+        <button id="btn-style">Toggle Mode</button>
+      </div>
+
+      <ul id="item-list" style="margin-top: 20px">
+        <li class="list-item">Item 1 (Hover me)</li>
+        <li class="list-item">Item 2 (Hover me)</li>
+      </ul>
+    </div>
+
+    <!-- dom script -->
+    <script>
+      // --- 1. SELECTORS (All ways to find elements) ---
+      const title = document.getElementById("main-title"); // ID bata
+      const desc = document.querySelector(".description"); // CSS Selector (Single)
+      const buttons = document.querySelectorAll("button"); // All buttons (NodeList)
+      const input = document.getElementById("user-input");
+      const container = document.getElementById("container");
+      const listItems = document.getElementsByClassName("list-item"); // Multiple items
+
+      // --- 2. CONTENT MODIFICATION (innerText vs innerHTML) ---
+      document.getElementById("btn-text").onclick = () => {
+        // textContent/innerText: Plain text matra lincha
+        title.innerText = input.value || "Updated Text!";
+      };
+
+      document.getElementById("btn-html").onclick = () => {
+        // innerHTML: HTML tags (like <u>, <b>) lai execute garcha
+        title.innerHTML = `<u>${input.value || "Underlined HTML"}</u>`;
+      };
+
+      // --- 3. STYLE & CLASS MANIPULATION ---
+      document.getElementById("btn-style").addEventListener("click", () => {
+        // Direct CSS Style Change
+        container.style.backgroundColor =
+          container.style.backgroundColor === "black" ? "white" : "black";
+        container.style.color =
+          container.style.color === "white" ? "black" : "white";
+
+        // Professional Way: Toggle (Adding/Removing a class)
+        title.classList.toggle("highlight");
+      });
+
+      // --- 4. MOST USED EVENTS ---
+
+      // A. CLICK (Already used above)
+
+      // B. MOUSEENTER & MOUSELEAVE (Hover Effects)
+      desc.addEventListener("mouseenter", () => {
+        desc.style.fontSize = "1.5rem";
+        desc.style.color = "orange";
+      });
+
+      desc.addEventListener("mouseleave", () => {
+        desc.style.fontSize = "1rem";
+        desc.style.color = "initial";
+      });
+
+      // C. INPUT EVENT (Real-time tracking)
+      input.addEventListener("input", (e) => {
+        console.log("Typing:", e.target.value);
+      });
+
+      // D. LOOPING THROUGH MULTIPLE ELEMENTS (Event Delegation)
+      Array.from(listItems).forEach((item, index) => {
+        item.addEventListener("dblclick", () => {
+          item.textContent = `Double Clicked Item ${index + 1}!`;
+          item.style.textDecoration = "line-through";
+        });
+      });
+    </script>
+  </body>
+</html>
